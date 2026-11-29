@@ -1,113 +1,86 @@
-# Thilothana Makeup Artist Studio 💄✨
+# Thilothana Makeup Artist Studio
 
-A luxury bridal, celebrity, and event makeup artist web platform built with a high-performance, modular, and serverless client-side architecture.
+A luxury bridal, groom, reception, and event makeup artist website for **Thilothana Makeup Artist** (Eachanari, Coimbatore, Tamil Nadu), built with a zero-backend HTML5 / CSS3 / ES6 architecture.
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-- **Luxury Studio Showcase**: High-impact visual presentation of bridal transformations, HD makeup, reception looks, and hair styling.
-- **Client Booking & Callback Inquiries**: Direct appointment booking and callback request forms with instant feedback modals.
+- **Authentic Tamil Nadu Wedding Showcase**: Hero slideshow, Bridal Experience process, The Thilothana Standard, Founder profile, Verified Client Reviews, FAQ accordion, and Studio Map & Booking.
+- **Interactive Portfolio Gallery (`gallery.html`)**:
+  - Category filter bar (`All Looks`, `Bridal`, `Groom`, `Wedding Couple`, `Reception & Engagement`, `Hair & Floral`).
+  - Full-screen **Lightbox Slideshow Modal** with previous/next controls, keyboard navigation (`Escape`, `ArrowLeft`, `ArrowRight`), and a direct `"Book This Look"` link.
+- **Premium Motion & Responsive UX**:
+  - `IntersectionObserver` scroll-reveal animations with stagger delays and `@media (prefers-reduced-motion: reduce)` support.
+  - Sticky frosted-glass header with collision-free responsive breakpoints from `320px` mobile to `1920px+` desktop.
+  - Floating Quick-Connect buttons for instant WhatsApp and phone reach.
 - **Client-Side Database Engine (`js/db.js`)**:
-  - Zero-backend dependency: Runs entirely on standard HTML5/ES6 and `localStorage`.
-  - Offline-first: Data persists in the browser with full support for static hosts (GitHub Pages, Netlify, Vercel, Replit).
-  - SQL & JSON portability: Comes with complete MySQL relational schemas (`database/schema.sql`) and master JSON fixtures (`database/database.json`).
-- **Comprehensive Admin Control Panel**:
-  - Filter inquiries by date, category, or customer name.
-  - One-click workflow to mark inquiries as completed or delete records.
-  - Live database backup (JSON export) and restore (JSON import).
-- **Fully Responsive & Fast**: Optimized for all devices (smartphones, tablets, and high-DPI desktop screens).
+  - Runs on `localStorage` with an in-memory deep-cloned fallback (`DEFAULT_DB`).
+  - Local-time timestamps for booking requests and admin filtering.
+  - JSON export/import backup and MySQL/JSON reference schemas under `database/`.
+- **Admin Control Panel (`login.html` / `admin.html`)**:
+  - Filter pending callback/booking requests by name/phone, date, or service category.
+  - Mark requests as completed, delete records, or export/import JSON backups.
 
 ---
 
-## 📁 Project Directory Structure
+## Project Structure
 
 ```text
-Makeup-Artist-Website/
-├── .gitignore               # Standard exclusions (OS files, IDE configs, logs)
-├── .replit                  # Replit cloud environment configuration
-├── README.md                # Project documentation and developer guide
+MAKEUP ARTIST WEBSITE/
+├── index.html               # Landing page (Hero slideshow, Services, Gallery preview, Process, About, Founder, Standards, Testimonials, FAQ, Booking, Footer)
+├── gallery.html             # Filterable portfolio gallery with Lightbox slideshow
+├── booking.html             # Dedicated appointment booking & studio map page
+├── login.html               # Admin portal login
+├── admin.html               # Admin dashboard (Pending, Completed, Database Backup)
 │
-├── index.html               # Main landing page (Hero, Services, About, Callback)
-├── booking.html             # Dedicated appointment booking page
-├── gallery.html             # Portfolio gallery of bridal & event looks
-├── login.html               # Secure administrator authentication page
-├── admin.html               # Admin control panel for managing inquiries & data
+├── css/
+│   ├── normalize.css        # Base CSS reset
+│   ├── bootstrap.min.css    # Bootstrap 4 grid & navbar utilities
+│   ├── font-awesome.min.css # Font Awesome 4.7 icons
+│   ├── style.css            # Primary theme, animations, lightbox, testimonials & quick-connect styles
+│   ├── responsive.css       # Breakpoint overrides for tablet & mobile
+│   ├── login.css            # Admin login card styles
+│   └── admin.css            # Admin dashboard table & tab styles
 │
-├── css/                     # Modular stylesheets
-│   ├── admin.css            # Styles for the admin dashboard
-│   ├── bootstrap.min.css    # Bootstrap 4 grid & layout framework
-│   ├── font-awesome.min.css # Font Awesome icon font styles
-│   ├── login.css            # Styles for the admin login portal
-│   ├── normalize.css        # Browser CSS reset
-│   ├── responsive.css       # Mobile & tablet responsiveness rules
-│   └── style.css            # Primary studio theme and branding styles
+├── js/
+│   ├── db.js                # Client-side localStorage DAO, seed fixtures & JSON backup/restore
+│   ├── main.js              # Preloader, sticky header, scroll-reveal, gallery filter, lightbox, FAQ & form handlers
+│   ├── login.js             # Admin session guard & login form handler
+│   └── admin.js             # Admin table rendering, filtering, completion & backup handlers
 │
-├── js/                      # JavaScript controllers & modules
-│   ├── admin.js             # Admin dashboard controller (filtering, table actions, backup)
-│   ├── db.js                # Core database layer (localStorage DAO & initial fixtures)
-│   ├── login.js             # Admin login validation controller
-│   └── main.js              # Client UI controller (preloader, smooth scroll, modal popups)
+├── images/
+│   ├── gallery/             # Tamil Nadu bridal, groom, couple, reception, haldi & poolajada photos
+│   ├── tes.png              # Founder portrait
+│   ├── logo.png / logo1.png # Header & footer brand logos
+│   ├── fav.png              # Favicon
+│   └── SOURCES.md           # Asset notes
 │
-├── images/                  # Studio images & photography
-│   ├── gallery/             # High-resolution portfolio images
-│   ├── fav.png              # Site favicon
-│   ├── logo.png             # Header brand logo
-│   ├── logo1.png            # Footer brand logo
-│   └── SOURCES.md           # Image attribution and photography credits
-│
-├── fonts/                   # Web fonts & icon sets
-│   ├── fontawesome-webfont.woff2
-│   ├── fontawesome-webfont.woff
-│   ├── fontawesome-webfont.ttf
-│   ├── fontawesome-webfont.eot
-│   └── fontawesome-webfont.svg
-│
-└── database/                # Relational schemas & data backups
-    ├── database.json        # Master initial data in JSON format
-    ├── schema.sql           # MySQL/MariaDB DDL & DML relational tables
-    └── README.md            # Database architecture and migration guide
+├── fonts/                   # Font Awesome webfont files
+└── database/
+    ├── database.json        # Master JSON fixture data
+    ├── schema.sql           # Relational MySQL/MariaDB schema
+    └── README.md            # Database schema documentation
 ```
 
 ---
 
-## 🚀 How to Run Locally
+## Running Locally
 
-Because this project is built with static web standards and a client-side database, **no PHP, Node.js runtime, or MySQL server is required** to use the website.
+No build step or backend server is required:
 
-### Option 1: VS Code Live Server (Recommended)
-1. Open the project folder in VS Code.
-2. Install the **Live Server** extension (`ritwickdey.LiveServer`).
-3. Right-click on `index.html` and click **"Open with Live Server"**.
-
-### Option 2: Python Built-in Server
 ```bash
 # Python 3
-python -m http.server 8000
+python -m http.server 8080
 ```
-Then visit `http://localhost:8000` in your web browser.
 
-### Option 3: Node.js (npx)
-```bash
-npx serve .
-```
+Then open `http://localhost:8080/index.html` in your browser.
 
 ---
 
-## 🔐 Admin Panel Access
+## Customization Guide
 
-1. Open `login.html` or navigate to `/login.html` in your browser.
-2. Use the default administrator credentials:
-   - **Username**: `admin`
-   - **Password**: `admin123`
-3. You will be redirected to `admin.html` where you can view pending inquiries, mark them as completed, filter records, or download a full JSON backup.
-
----
-
-## 🛠️ Technology Stack
-
-- **Markup**: Semantic HTML5 with complete SEO meta tags
-- **Styling**: Modular Vanilla CSS3, CSS Grid, Flexbox, and Bootstrap 4
-- **Scripting**: Modern Vanilla JavaScript (ES6+), jQuery (for Bootstrap components)
-- **Data Persistence**: HTML5 `localStorage` via `js/db.js`
-- **Typography & Icons**: Font Awesome 4.7, Google Fonts (*Playfair Display*, *Plus Jakarta Sans*)
+- **Studio Contact & Brand Info**: Update `DEFAULT_DB.site_content` in `js/db.js` and the corresponding links in `index.html`, `gallery.html`, and `booking.html`.
+- **Theme Colors**: Primary accent `#bc1939`, soft blush `#fff5f7`, and dark espresso `#211016` are defined in `css/style.css`.
+- **Gallery Looks**: Add images to `images/gallery/` and add a matching `.gallery_item_col` card with `data-category` in `gallery.html` (and update `DEFAULT_DB.gallery_items` in `js/db.js`).
+- **Admin Credentials**: Default demo credentials in `js/db.js` (`DEFAULT_DB.admin_users`) are `admin` / `admin123` — replace before deploying publicly.

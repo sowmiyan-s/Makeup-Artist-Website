@@ -9,18 +9,18 @@ const ADMIN_SESSION_KEY = 'thilothana_admin_session';
 
 const DEFAULT_DB = {
   site_content: {
-    site_title: "Thilothana Makeup Artist | Luxury Bridal, HD & Celebrity Makeup Studio",
+    site_title: "Thilothana Makeup Artist | Bridal, Muhurtham & Groom Makeup in Coimbatore",
     brand_name: "Thilothana Makeup Artist",
-    tagline: "Radiance • Artistry • Elegance",
+    tagline: "Traditional • Natural • Radiant",
     phone_number: "(+91) 7695826978",
     whatsapp_number: "917695826978",
     email_address: "thilothanamakeupartist05@gmail.com",
     studio_address: "Eachanari, Pollachi Main Road, Coimbatore, Tamil Nadu - 641021",
     instagram_url: "https://www.instagram.com/thilo__makeupartist?igsh=OGxuYXphMW81a3Zo",
     founder_name: "Thilothana",
-    founder_role: "Owner & Certified Master Makeup Artist",
-    founder_experience: "7+ Years & 500+ Brides Transformed",
-    founder_bio: "I am Thilothana, a certified master makeup artist based in Coimbatore. Specializing in customized looks for brides, celebrities, and special celebrations, my philosophy focuses on enhancing your natural facial contours, celebrating individual beauty, and delivering an unforgettable luxury experience."
+    founder_role: "Founder & Certified Bridal Makeup Artist",
+    founder_experience: "7+ Years & 500+ Brides Styled",
+    founder_bio: "I'm Thilothana, a certified bridal and groom makeup artist based in Coimbatore. Over the past 7+ years, I have styled 500+ Tamil Nadu brides and grooms for Muhurthams, receptions, Seemanthams, and family celebrations—focusing on natural skin-matched shades, clean brush hygiene, and comfortable, long-lasting wear."
   },
   admin_users: [
     {
@@ -51,34 +51,34 @@ const DEFAULT_DB = {
     },
     {
       id: 2,
-      title: "Reception & Party Glam",
+      title: "Reception & Evening Glam",
       category: "Reception MakeUp",
       price_estimate: "₹6,000 - ₹12,000",
       duration: "2 Hours",
       image: "images/girl2.png",
-      badge: "Red Carpet",
-      description: "High-glamour evening transformation with dramatic smokey eyes, winged precision, high-beam glow, and modern textured hairstyles.",
+      badge: "Evening Glam",
+      description: "Soft-glam evening reception look with subtle smokey eyes, clean winged liner, dewy highlight, and modern textured hairstyles.",
       features: [
-        "Precision Winged & Sultry Smokey Eyes",
+        "Precision Winged & Soft Smokey Eyes",
         "Long-Wear Velvet Base & Sculpting",
-        "International Red Carpet Trends",
+        "Matched to Silk Sarees & Reception Gowns",
         "Customized Lip & Highlighter Harmony"
       ]
     },
     {
       id: 3,
-      title: "Pro HD & Celebrity Glass Skin",
-      category: "Pro HD MakeUp",
-      price_estimate: "₹7,500 - ₹15,000",
-      duration: "2.5 Hours",
-      image: "images/girl3.png",
-      badge: "Trending",
-      description: "Weightless, hyper-radiant 4K camera-ready makeup that mimics healthy dewy skin without cakeyness under harsh studio lighting.",
+      title: "Groom HD & Natural Skin Finish",
+      category: "Groom HD MakeUp",
+      price_estimate: "₹4,000 - ₹7,500",
+      duration: "1.5 Hours",
+      image: "images/gallery/tn-groom-muhurtham.jpg",
+      badge: "Groom Special",
+      description: "Shine-free, camera-ready HD grooming for Tamil Nadu grooms that evens out skin tone naturally without looking made-up under wedding flash.",
       features: [
-        "4K Flash & Camera Proof Texture",
-        "Infused with Luxury Hydrating Serums",
-        "Natural Micro-Blending Technique",
-        "Feathered Brow Architecture"
+        "Matte Anti-Shine Finish in 4K Photos",
+        "Natural Skin-Tone Blending (Zero Grey Cast)",
+        "Neat Hair & Beard Setting",
+        "Sweat-Resistant for Mandapam & Reception"
       ]
     },
     {
@@ -87,7 +87,7 @@ const DEFAULT_DB = {
       category: "Maternity MakeUp",
       price_estimate: "₹5,000 - ₹9,000",
       duration: "2 Hours",
-      image: "images/gallery/beauty-03.jpg",
+      image: "images/gallery/tn-haldi-glow.jpg",
       badge: "Gentle Care",
       description: "Gentle, pregnancy-safe makeup formulations designed to highlight the expectant mother's natural glow for maternity photoshoots.",
       features: [
@@ -99,32 +99,32 @@ const DEFAULT_DB = {
     },
     {
       id: 5,
-      title: "Engagement & Pre-Wedding",
-      category: "Engagement MakeUp",
+      title: "Nichayathartham & Engagement",
+      category: "Engagement / Nichayathartham",
       price_estimate: "₹8,000 - ₹14,000",
       duration: "2.5 Hours",
-      image: "images/gallery/bridal-02.jpg",
-      badge: "Romantic",
-      description: "Vibrant and romantic makeup harmonized with your designer lehenga or pastel gown for unforgettable couple portraits.",
+      image: "images/gallery/tn-engagement-pastel.jpg",
+      badge: "Engagement",
+      description: "Fresh, radiant engagement makeup matched to your pastel Kanchipuram saree or lehenga for natural outdoor and hall portraits.",
       features: [
         "Palette Customized to Outfit Hues",
         "All-Weather Sweat Resistance",
-        "Contemporary Floral Crown Styling",
+        "Soft Curls with Baby's Breath or Jasmine",
         "Flawless Outdoor Photography Ready"
       ]
     },
     {
       id: 6,
-      title: "Hairstyling & Saree Draping",
-      category: "Hair Styling",
+      title: "Poolajada & Kanchipuram Saree Draping",
+      category: "Saree Draping & Hair Styling",
       price_estimate: "₹2,500 - ₹5,000",
       duration: "1.5 Hours",
-      image: "images/gallery/extra-01.jpg",
+      image: "images/gallery/tn-bride-poolajada.jpg",
       badge: "Styling",
-      description: "Traditional South Indian poolajada braid decoration, modern messy buns, Hollywood waves, and pin-sharp saree pleating.",
+      description: "Traditional South Indian Mallipoo & Kanakambaram Poolajada braid decoration, modern textured buns, and crisp Kanchipuram saree box-pleating.",
       features: [
         "South Indian Poolajada & Flower Decor",
-        "Messy Textured Buns & Glam Waves",
+        "Messy Textured Buns & Soft Waves",
         "Perfect Box Fold Saree Pleating",
         "Ironing & Pre-Pleating Support"
       ]
@@ -163,7 +163,7 @@ const DEFAULT_DB = {
       title: "Contemporary Pastel Bride",
       category: "bridal",
       category_name: "Bridal Artistry",
-      image: "images/gallery/bridal-02.jpg",
+      image: "images/gallery/tn-engagement-pastel.jpg",
       caption: "Modern pastel lehenga bride with soft romantic curls, baby's breath blossoms, and velvet rose lips.",
       is_ai_nano: false
     },
@@ -172,7 +172,7 @@ const DEFAULT_DB = {
       title: "Natural Radiant Maternity Glow",
       category: "natural",
       category_name: "Natural & Celebrations",
-      image: "images/gallery/beauty-03.jpg",
+      image: "images/gallery/tn-haldi-glow.jpg",
       caption: "Gentle photoshoot look designed to accentuate natural mother-to-be radiance.",
       is_ai_nano: false
     },
@@ -181,7 +181,7 @@ const DEFAULT_DB = {
       title: "High-Definition Editorial Beauty",
       category: "hd",
       category_name: "Pro HD & Glass Skin",
-      image: "images/gallery/beauty-04.jpg",
+      image: "images/gallery/tn-reception-glam.jpg",
       caption: "Studio photoshoot makeup with sculpted bone structure and defined satin lip finish.",
       is_ai_nano: false
     },
@@ -190,7 +190,7 @@ const DEFAULT_DB = {
       title: "Traditional Poolajada Braided Hair",
       category: "hair",
       category_name: "Hair & Styling",
-      image: "images/gallery/extra-01.jpg",
+      image: "images/gallery/tn-bride-poolajada.jpg",
       caption: "Intricately woven South Indian bridal braid ornamented with fresh blooms and antique gold billai.",
       is_ai_nano: false
     },
@@ -199,7 +199,7 @@ const DEFAULT_DB = {
       title: "Modern Textured Bun & Saree Drape",
       category: "hair",
       category_name: "Hair & Styling",
-      image: "images/gallery/extra-02.jpg",
+      image: "images/gallery/tn-bridal-braid-detail.jpg",
       caption: "Modern textured updo accessorized with pearls and crisp box-pleated Kanchipuram silk saree.",
       is_ai_nano: false
     }
@@ -316,7 +316,7 @@ const DB = {
     } catch (e) {
       console.error(e);
     }
-    return DEFAULT_DB;
+    return JSON.parse(JSON.stringify(DEFAULT_DB));
   },
 
   saveRaw(data) {
@@ -383,13 +383,15 @@ const DB = {
     return requests;
   },
 
+  formatLocalTimestamp(date = new Date()) {
+    const pad = n => String(n).padStart(2, '0');
+    return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}:${pad(date.getSeconds())}`;
+  },
+
   addCallbackRequest(formData) {
     const db = this.getRaw();
     const newId = (db.callback_requests.length > 0 ? Math.max(...db.callback_requests.map(r => r.id)) : 0) + 1;
-    
-    // Timestamp in Indian Standard Time style
-    const now = new Date();
-    const dateStr = now.toISOString().replace('T', ' ').substring(0, 19);
+    const dateStr = this.formatLocalTimestamp();
 
     const newRequest = {
       id: newId,
@@ -417,8 +419,7 @@ const DB = {
     const req = db.callback_requests.splice(index, 1)[0];
     const newCompletedId = (db.completed_requests.length > 0 ? Math.max(...db.completed_requests.map(r => r.id)) : 0) + 1;
 
-    const now = new Date();
-    const completedAt = now.toISOString().replace('T', ' ').substring(0, 19);
+    const completedAt = this.formatLocalTimestamp();
 
     const completedReq = {
       id: newCompletedId,
@@ -427,9 +428,11 @@ const DB = {
       phone: req.phone,
       category: req.category,
       address: req.address,
+      event_date: req.event_date || '',
       description: req.description,
       submitted_at: req.submitted_at,
       completed_at: completedAt,
+      admin_notes: req.admin_notes || '',
       feedback: feedback || 'Completed successfully'
     };
 
@@ -535,7 +538,9 @@ const DB = {
     const dlAnchorElem = document.createElement('a');
     dlAnchorElem.setAttribute("href", dataStr);
     dlAnchorElem.setAttribute("download", `makeup_artist_db_backup_${new Date().toISOString().substring(0,10)}.json`);
+    document.body.appendChild(dlAnchorElem);
     dlAnchorElem.click();
+    document.body.removeChild(dlAnchorElem);
   },
 
   importDatabaseJSON(jsonStr) {
@@ -552,7 +557,7 @@ const DB = {
   },
 
   resetToDefault() {
-    this.saveRaw(DEFAULT_DB);
+    this.saveRaw(JSON.parse(JSON.stringify(DEFAULT_DB)));
   }
 };
 

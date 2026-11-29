@@ -91,7 +91,7 @@
       "category": "Celebration",
       "price_estimate": "₹5,000 - ₹9,000",
       "duration": "2 Hours",
-      "image": "images/gallery/beauty-03.jpg",
+      "image": "images/gallery/tn-haldi-glow.jpg",
       "badge": "Gentle",
       "description": "Gentle, pregnancy-safe makeup formulations designed to highlight the expectant mother's natural glow for maternity photoshoots.",
       "features": [
@@ -107,7 +107,7 @@
       "category": "Bridal",
       "price_estimate": "₹8,000 - ₹14,000",
       "duration": "2.5 Hours",
-      "image": "images/gallery/bridal-02.jpg",
+      "image": "images/gallery/tn-engagement-pastel.jpg",
       "badge": "Romantic",
       "description": "Vibrant and romantic makeup harmonized with your designer lehenga or pastel gown for unforgettable couple portraits.",
       "features": [
@@ -123,7 +123,7 @@
       "category": "Styling",
       "price_estimate": "₹2,500 - ₹5,000",
       "duration": "1.5 Hours",
-      "image": "images/gallery/extra-01.jpg",
+      "image": "images/gallery/tn-bride-poolajada.jpg",
       "badge": "Styling",
       "description": "Traditional South Indian poolajada braid decoration, modern messy buns, Hollywood waves, and pin-sharp saree pleating.",
       "features": [
@@ -160,35 +160,35 @@
       "id": 4,
       "title": "Contemporary Pastel Bride",
       "category": "bridal",
-      "image": "images/gallery/bridal-02.jpg",
+      "image": "images/gallery/tn-engagement-pastel.jpg",
       "caption": "Modern pastel lehenga bride with soft romantic curls, baby's breath blossoms, and velvet rose lips."
     },
     {
       "id": 5,
       "title": "Natural Radiant Maternity Glow",
       "category": "natural",
-      "image": "images/gallery/beauty-03.jpg",
+      "image": "images/gallery/tn-haldi-glow.jpg",
       "caption": "Gentle photoshoot look designed to accentuate natural mother-to-be radiance."
     },
     {
       "id": 6,
       "title": "High-Definition Editorial Beauty",
       "category": "hd",
-      "image": "images/gallery/beauty-04.jpg",
+      "image": "images/gallery/tn-reception-glam.jpg",
       "caption": "Studio photoshoot makeup with sculpted bone structure and defined satin lip finish."
     },
     {
       "id": 7,
       "title": "Traditional Poolajada Braided Hair",
       "category": "hair",
-      "image": "images/gallery/extra-01.jpg",
+      "image": "images/gallery/tn-bride-poolajada.jpg",
       "caption": "Intricately woven South Indian bridal braid ornamented with fresh blooms and antique gold billai."
     },
     {
       "id": 8,
       "title": "Modern Textured Bun & Saree Drape",
       "category": "hair",
-      "image": "images/gallery/extra-02.jpg",
+      "image": "images/gallery/tn-bridal-braid-detail.jpg",
       "caption": "Modern textured updo accessorized with pearls and crisp box-pleated Kanchipuram silk saree."
     }
   ],
